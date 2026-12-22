@@ -1,0 +1,6 @@
+{
+  "name": "rupiyo-api",
+  "version": "1.0.0",
+  "description": "Rupiyo backend API — AI insights proxy",
+  "private": true
+}
